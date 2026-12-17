@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-label="Add Goldex to a phone home screen in four steps: open in browser, open browser menu, choose Add to Home Screen, tap the icon">
+  <rect width="900" height="230" rx="18" fill="#151a26"/>
+  <rect x="0.5" y="0.5" width="899" height="229" rx="17.5" fill="none" stroke="#76e0b2" stroke-opacity="0.28"/>
+  <text x="26" y="36" fill="#76e0b2" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="2">MOBILE ACCESS · PWA · NO APP STORE, NO APK</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="24" y="58" width="202" height="118" rx="14" fill="#1b2233" stroke="#fbf4e3" stroke-opacity="0.14"/>
+    <circle cx="52" cy="88" r="15" fill="#f2c45a"/>
+    <text x="52" y="94" text-anchor="middle" fill="#171006" font-size="16" font-weight="900">1</text>
+    <text x="40" y="128" fill="#ffffff" font-size="16" font-weight="900">Open in browser</text>
+    <text x="40" y="150" fill="#c9c0ad" font-size="12" font-weight="700">Safari on iPhone or Chrome on Android</text>
+
+    <rect x="246" y="58" width="202" height="118" rx="14" fill="#1b2233" stroke="#fbf4e3" stroke-opacity="0.14"/>
+    <circle cx="274" cy="88" r="15" fill="#f2c45a"/>
+    <text x="274" y="94" text-anchor="middle" fill="#171006" font-size="16" font-weight="900">2</text>
+    <text x="262" y="128" fill="#ffffff" font-size="16" font-weight="900">Open the menu</text>
+    <text x="262" y="150" fill="#c9c0ad" font-size="12" font-weight="700">Share icon on iPhone · three dots on Android</text>
+
+    <rect x="468" y="58" width="202" height="118" rx="14" fill="#1b2233" stroke="#fbf4e3" stroke-opacity="0.14"/>
+    <circle cx="496" cy="88" r="15" fill="#f2c45a"/>
+    <text x="496" y="94" text-anchor="middle" fill="#171006" font-size="16" font-weight="900">3</text>
+    <text x="484" y="128" fill="#ffffff" font-size="16" font-weight="900">Add to Home Screen</text>
+    <text x="484" y="150" fill="#c9c0ad" font-size="12" font-weight="700">Pick the browser option with that name</text>
+
+    <rect x="690" y="58" width="186" height="118" rx="14" fill="#1b2233" stroke="#fbf4e3" stroke-opacity="0.14"/>
+    <circle cx="718" cy="88" r="15" fill="#76e0b2"/>
+    <text x="718" y="94" text-anchor="middle" fill="#0c1a14" font-size="16" font-weight="900">4</text>
+    <text x="706" y="128" fill="#ffffff" font-size="16" font-weight="900">Tap the icon</text>
+    <text x="706" y="150" fill="#c9c0ad" font-size="12" font-weight="700">Goldex opens in one tap</text>
+  </g>
+  <text x="26" y="206" fill="#c9c0ad" font-family="Segoe UI, Arial, sans-serif" font-size="11">Own editorial diagram · add-to-home-screen paths · official site describes the app as a PWA (en-CA page, 17 Dec 2026)</text>
+</svg>

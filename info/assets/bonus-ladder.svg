@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" width="900" height="290" role="img" aria-label="Goldex welcome package ladder: four deposit bonuses GOLDEX1 to GOLDEX4 adding up to 325 percent and 57,000 dollars plus 500 free spins">
+  <rect width="900" height="290" rx="18" fill="#151a26"/>
+  <rect x="0.5" y="0.5" width="899" height="289" rx="17.5" fill="none" stroke="#f2c45a" stroke-opacity="0.25"/>
+  <text x="26" y="34" fill="#ffdc8f" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="2">WELCOME PACKAGE · FOUR DEPOSITS · ONE LADDER</text>
+  <text x="26" y="66" fill="#fbf4e3" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="900">325% up to $57,000 + 500 FS</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="24" y="86" width="204" height="168" rx="14" fill="#1b2233" stroke="#f2c45a" stroke-opacity="0.35"/>
+    <text x="40" y="110" fill="#c9c0ad" font-size="11" font-weight="800" letter-spacing="1.5">1ST DEPOSIT</text>
+    <text x="40" y="142" fill="#f2c45a" font-size="34" font-weight="900">100%</text>
+    <text x="40" y="166" fill="#ffffff" font-size="15" font-weight="800">up to $6,000</text>
+    <text x="40" y="186" fill="#c9c0ad" font-size="13" font-weight="700">+ 100 free spins</text>
+    <rect x="40" y="202" width="172" height="10" rx="5" fill="#0c121d"/>
+    <rect x="40" y="202" width="172" height="10" rx="5" fill="#f2c45a"/>
+    <text x="40" y="236" fill="#76e0b2" font-size="14" font-weight="900" letter-spacing="1">GOLDEX1</text>
+
+    <rect x="240" y="86" width="204" height="168" rx="14" fill="#1b2233" stroke="#f2c45a" stroke-opacity="0.35"/>
+    <text x="256" y="110" fill="#c9c0ad" font-size="11" font-weight="800" letter-spacing="1.5">2ND DEPOSIT</text>
+    <text x="256" y="142" fill="#f2c45a" font-size="34" font-weight="900">100%</text>
+    <text x="256" y="166" fill="#ffffff" font-size="15" font-weight="800">up to $12,000</text>
+    <text x="256" y="186" fill="#c9c0ad" font-size="13" font-weight="700">+ 100 free spins</text>
+    <rect x="256" y="202" width="172" height="10" rx="5" fill="#0c121d"/>
+    <rect x="256" y="202" width="172" height="10" rx="5" fill="#f2c45a"/>
+    <text x="256" y="236" fill="#76e0b2" font-size="14" font-weight="900" letter-spacing="1">GOLDEX2</text>
+
+    <rect x="456" y="86" width="204" height="168" rx="14" fill="#1b2233" stroke="#f2c45a" stroke-opacity="0.35"/>
+    <text x="472" y="110" fill="#c9c0ad" font-size="11" font-weight="800" letter-spacing="1.5">3RD DEPOSIT</text>
+    <text x="472" y="142" fill="#f2c45a" font-size="34" font-weight="900">50%</text>
+    <text x="472" y="166" fill="#ffffff" font-size="15" font-weight="800">up to $15,000</text>
+    <text x="472" y="186" fill="#c9c0ad" font-size="13" font-weight="700">+ 100 free spins</text>
+    <rect x="472" y="202" width="172" height="10" rx="5" fill="#0c121d"/>
+    <rect x="472" y="202" width="86" height="10" rx="5" fill="#f2c45a"/>
+    <text x="472" y="236" fill="#76e0b2" font-size="14" font-weight="900" letter-spacing="1">GOLDEX3</text>
+
+    <rect x="672" y="86" width="204" height="168" rx="14" fill="#1b2233" stroke="#f2c45a" stroke-opacity="0.35"/>
+    <text x="688" y="110" fill="#c9c0ad" font-size="11" font-weight="800" letter-spacing="1.5">4TH DEPOSIT</text>
+    <text x="688" y="142" fill="#f2c45a" font-size="34" font-weight="900">75%</text>
+    <text x="688" y="166" fill="#ffffff" font-size="15" font-weight="800">up to $24,000</text>
+    <text x="688" y="186" fill="#c9c0ad" font-size="13" font-weight="700">+ 200 free spins</text>
+    <rect x="688" y="202" width="172" height="10" rx="5" fill="#0c121d"/>
+    <rect x="688" y="202" width="129" height="10" rx="5" fill="#f2c45a"/>
+    <text x="688" y="236" fill="#76e0b2" font-size="14" font-weight="900" letter-spacing="1">GOLDEX4</text>
+  </g>
+  <text x="26" y="276" fill="#c9c0ad" font-family="Segoe UI, Arial, sans-serif" font-size="11">Own editorial diagram · bars show deposit match % · figures from the official en-AU home page, 17 Dec 2026</text>
+</svg>
